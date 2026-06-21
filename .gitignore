@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.zip
+
+# Test / coverage
+coverage/
+.vitest/
+
+# Editor / OS
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Local env
+.env
+.env.local
+
+# Vite
+.vite/
+
+# Generated icons are committed for reproducible builds; the large real
+# Stockfish binary (if you add one) should NOT be committed:
+public/engine/stockfish.wasm
+public/engine/stockfish-*.wasm
