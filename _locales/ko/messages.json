@@ -1,0 +1,92 @@
+{
+  "appName": {
+    "message": "방금 블런더였나?",
+    "description": "Extension name shown in manifest, browser toolbar, and popup heading (max 45 Unicode chars)."
+  },
+  "appDesc": {
+    "message": "로컬 Stockfish 엔진으로 실시간 체스 대국을 분석해 블런더 순간을 즉시 알려줍니다. 어떤 데이터도 브라우저 밖으로 나가지 않습니다.",
+    "description": "Short extension summary in manifest.json and store header (max 132 Unicode chars)."
+  },
+  "popupSubtitle": {
+    "message": "로컬 Stockfish가 대국을 분석합니다. 외부로 전송되는 데이터는 없습니다.",
+    "description": "Privacy and local-engine subtitle shown under the popup title."
+  },
+  "settingEnabled": {
+    "message": "사용 중",
+    "description": "Toggle label enabling or pausing live move evaluation."
+  },
+  "settingAnnounceOpponent": {
+    "message": "상대방 실수도 알림",
+    "description": "Toggle label enabling toast notifications for opponent mistakes and blunders."
+  },
+  "settingEngineDepth": {
+    "message": "엔진 탐색 깊이: $DEPTH$",
+    "description": "Range slider label displaying current Stockfish search depth.",
+    "placeholders": {
+      "depth": {
+        "content": "$1",
+        "example": "13"
+      }
+    }
+  },
+  "thresholdsLegend": {
+    "message": "기준값 (센티폰)",
+    "description": "Fieldset legend for centipawn-loss classification thresholds."
+  },
+  "severityOk": {
+    "message": "양호",
+    "description": "Label for a sound move with no significant centipawn loss."
+  },
+  "severityInaccuracy": {
+    "message": "부정확한 수",
+    "description": "Chess annotation term for an inaccuracy (?!)."
+  },
+  "severityMistake": {
+    "message": "실수",
+    "description": "Chess annotation term for a mistake (?)."
+  },
+  "severityBlunder": {
+    "message": "블런더",
+    "description": "Chess annotation term for a blunder (??)."
+  },
+  "playerYou": {
+    "message": "나",
+    "description": "Label referring to the user in move judgment toasts."
+  },
+  "playerOpponent": {
+    "message": "상대",
+    "description": "Label referring to the opponent in move judgment toasts."
+  },
+  "toastHeadline": {
+    "message": "$PLAYER$: $JUDGMENT$",
+    "description": "Headline combining mover label and move judgment severity.",
+    "placeholders": {
+      "player": {
+        "content": "$1",
+        "example": "You"
+      },
+      "judgment": {
+        "content": "$2",
+        "example": "Blunder"
+      }
+    }
+  },
+  "labelEvaluation": {
+    "message": "평가",
+    "description": "Chess term for engine position evaluation."
+  },
+  "labelBestMove": {
+    "message": "최선의 수",
+    "description": "Chess term for the engine's recommended best move."
+  },
+  "toastBestMove": {
+    "message": "최선의 수: $MOVE$",
+    "description": "Toast line showing the engine's best UCI move.",
+    "placeholders": {
+      "move": {
+        "content": "$1",
+        "example": "e2e4"
+      }
+    }
+  }
+}

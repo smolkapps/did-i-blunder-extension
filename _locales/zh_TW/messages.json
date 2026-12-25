@@ -1,0 +1,92 @@
+{
+  "appName": {
+    "message": "剛才走出敗著了嗎？",
+    "description": "Extension name shown in manifest, browser toolbar, and popup heading (max 45 Unicode chars)."
+  },
+  "appDesc": {
+    "message": "透過本機 Stockfish 引擎即時監測你的西洋棋對局，出現敗著時立即提醒。任何對局資料都不會離開瀏覽器。",
+    "description": "Short extension summary in manifest.json and store header (max 132 Unicode chars)."
+  },
+  "popupSubtitle": {
+    "message": "本機 Stockfish 即時分析對局，所有資料皆留在瀏覽器內。",
+    "description": "Privacy and local-engine subtitle shown under the popup title."
+  },
+  "settingEnabled": {
+    "message": "已啟用",
+    "description": "Toggle label enabling or pausing live move evaluation."
+  },
+  "settingAnnounceOpponent": {
+    "message": "提示對手失誤",
+    "description": "Toggle label enabling toast notifications for opponent mistakes and blunders."
+  },
+  "settingEngineDepth": {
+    "message": "引擎深度：$DEPTH$",
+    "description": "Range slider label displaying current Stockfish search depth.",
+    "placeholders": {
+      "depth": {
+        "content": "$1",
+        "example": "13"
+      }
+    }
+  },
+  "thresholdsLegend": {
+    "message": "門檻值（厘兵）",
+    "description": "Fieldset legend for centipawn-loss classification thresholds."
+  },
+  "severityOk": {
+    "message": "正常",
+    "description": "Label for a sound move with no significant centipawn loss."
+  },
+  "severityInaccuracy": {
+    "message": "不精確",
+    "description": "Chess annotation term for an inaccuracy (?!)."
+  },
+  "severityMistake": {
+    "message": "失誤",
+    "description": "Chess annotation term for a mistake (?)."
+  },
+  "severityBlunder": {
+    "message": "敗著",
+    "description": "Chess annotation term for a blunder (??)."
+  },
+  "playerYou": {
+    "message": "你",
+    "description": "Label referring to the user in move judgment toasts."
+  },
+  "playerOpponent": {
+    "message": "對手",
+    "description": "Label referring to the opponent in move judgment toasts."
+  },
+  "toastHeadline": {
+    "message": "$PLAYER$：$JUDGMENT$",
+    "description": "Headline combining mover label and move judgment severity.",
+    "placeholders": {
+      "player": {
+        "content": "$1",
+        "example": "You"
+      },
+      "judgment": {
+        "content": "$2",
+        "example": "Blunder"
+      }
+    }
+  },
+  "labelEvaluation": {
+    "message": "局面評估",
+    "description": "Chess term for engine position evaluation."
+  },
+  "labelBestMove": {
+    "message": "最佳著法",
+    "description": "Chess term for the engine's recommended best move."
+  },
+  "toastBestMove": {
+    "message": "最佳著法：$MOVE$",
+    "description": "Toast line showing the engine's best UCI move.",
+    "placeholders": {
+      "move": {
+        "content": "$1",
+        "example": "e2e4"
+      }
+    }
+  }
+}

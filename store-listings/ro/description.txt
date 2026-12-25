@@ -1,0 +1,10 @@
+Am făcut o gafă? monitorizează tabla ta de șah în timp real și te avertizează imediat când o mutare pierde avantaj semnificativ, folosind un motor Stockfish local în browser.
+
+Funcționalități:
+• Detectare automată a culorii pieselor și a poziției pe Lichess, Chess.com și Chessable.
+• Evaluare UCI locală după fiecare mutare, raportată la jucătorul care tocmai a mutat.
+• Alerte rapide pe ecran pentru Inexactitate (?!), Greșeală (?) și Gafă (??), afișând diferența de Evaluare și Cea mai bună mutare.
+• Setări configurabile: activare rapidă, afișarea erorilor adversarului, Adâncime motor (4–22) și praguri în centipioni.
+
+Confidențialitate:
+• Analiză 100% locală. Nicio poziție sau mutare nu este transmisă în afara browserului tău.

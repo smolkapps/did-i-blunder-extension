@@ -8,6 +8,9 @@ dist/
 # Test / coverage
 coverage/
 .vitest/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
 # Editor / OS
 .DS_Store

@@ -1,0 +1,92 @@
+{
+  "appName": {
+    "message": "Sem naredil hudo napako?",
+    "description": "Extension name shown in manifest, browser toolbar, and popup heading (max 45 Unicode chars)."
+  },
+  "appDesc": {
+    "message": "Spremlja vašo šahovsko partijo v živo z lokalnim Stockfishem in takoj javi hudo napako. Noben podatek ne zapusti brskalnika.",
+    "description": "Short extension summary in manifest.json and store header (max 132 Unicode chars)."
+  },
+  "popupSubtitle": {
+    "message": "Lokalni Stockfish spremlja igro. Nič ne zapusti brskalnika.",
+    "description": "Privacy and local-engine subtitle shown under the popup title."
+  },
+  "settingEnabled": {
+    "message": "Omogočeno",
+    "description": "Toggle label enabling or pausing live move evaluation."
+  },
+  "settingAnnounceOpponent": {
+    "message": "Opozori na poteze nasprotnika",
+    "description": "Toggle label enabling toast notifications for opponent mistakes and blunders."
+  },
+  "settingEngineDepth": {
+    "message": "Globina motorja: $DEPTH$",
+    "description": "Range slider label displaying current Stockfish search depth.",
+    "placeholders": {
+      "depth": {
+        "content": "$1",
+        "example": "13"
+      }
+    }
+  },
+  "thresholdsLegend": {
+    "message": "Meje (centikmetje)",
+    "description": "Fieldset legend for centipawn-loss classification thresholds."
+  },
+  "severityOk": {
+    "message": "V redu",
+    "description": "Label for a sound move with no significant centipawn loss."
+  },
+  "severityInaccuracy": {
+    "message": "Nenatančnost",
+    "description": "Chess annotation term for an inaccuracy (?!)."
+  },
+  "severityMistake": {
+    "message": "Napaka",
+    "description": "Chess annotation term for a mistake (?)."
+  },
+  "severityBlunder": {
+    "message": "Huda napaka",
+    "description": "Chess annotation term for a blunder (??)."
+  },
+  "playerYou": {
+    "message": "Vi",
+    "description": "Label referring to the user in move judgment toasts."
+  },
+  "playerOpponent": {
+    "message": "Nasprotnik",
+    "description": "Label referring to the opponent in move judgment toasts."
+  },
+  "toastHeadline": {
+    "message": "$PLAYER$: $JUDGMENT$",
+    "description": "Headline combining mover label and move judgment severity.",
+    "placeholders": {
+      "player": {
+        "content": "$1",
+        "example": "You"
+      },
+      "judgment": {
+        "content": "$2",
+        "example": "Blunder"
+      }
+    }
+  },
+  "labelEvaluation": {
+    "message": "Ocena",
+    "description": "Chess term for engine position evaluation."
+  },
+  "labelBestMove": {
+    "message": "Najboljša poteza",
+    "description": "Chess term for the engine's recommended best move."
+  },
+  "toastBestMove": {
+    "message": "Najboljša poteza: $MOVE$",
+    "description": "Toast line showing the engine's best UCI move.",
+    "placeholders": {
+      "move": {
+        "content": "$1",
+        "example": "e2e4"
+      }
+    }
+  }
+}

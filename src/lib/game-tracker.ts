@@ -35,6 +35,8 @@ export interface TrackedMove {
   judgment: MoveJudgment;
   fenBefore: string;
   fenAfter: string;
+  /** Best UCI move that was available in `fenBefore`, if reported by engine. */
+  bestMove?: string;
 }
 
 export class GameTracker {
@@ -46,6 +48,7 @@ export class GameTracker {
   private prevFen: string | null = null;
   /** Previous position's eval, normalized to White POV (stable reference). */
   private prevEvalWhite: NormalizedEval | null = null;
+  private prevBestMove: string | undefined = undefined;
 
   constructor(evaluator: Evaluator, opts: TrackerOptions) {
     this.evaluator = evaluator;
@@ -80,11 +83,14 @@ export class GameTracker {
         judgment,
         fenBefore: this.prevFen,
         fenAfter: fen,
+        ...(this.prevBestMove ? { bestMove: this.prevBestMove } : {}),
       };
     }
 
     this.prevFen = fen;
     this.prevEvalWhite = newEvalWhite;
+    this.prevBestMove =
+      ev.bestMove && ev.bestMove !== "0000" ? ev.bestMove : undefined;
     return result;
   }
 
@@ -92,6 +98,7 @@ export class GameTracker {
   reset(): void {
     this.prevFen = null;
     this.prevEvalWhite = null;
+    this.prevBestMove = undefined;
   }
 }
 

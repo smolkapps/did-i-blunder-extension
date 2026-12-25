@@ -82,10 +82,15 @@ export class StockfishEngine implements Evaluator {
       await this.waitFor("readyok");
       this.send(`go depth ${depth}`);
       const lines = await this.waitFor("bestmove");
-      const { bestInfo } = collectSearchResult(lines);
+      const { bestInfo, bestMove } = collectSearchResult(lines);
       const raw = bestInfo?.score ?? { cp: 0 };
       const reachedDepth = bestInfo?.depth ?? depth;
-      return { fen, depth: reachedDepth, raw } satisfies EngineEvaluation;
+      return {
+        fen,
+        depth: reachedDepth,
+        raw,
+        ...(bestMove && bestMove !== "0000" ? { bestMove } : {}),
+      } satisfies EngineEvaluation;
     });
     // Keep the queue chained even if this run rejects.
     this.queue = run.catch(() => undefined);

@@ -1,0 +1,8 @@
+{
+  "locale": "tr",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Vahim hata mı yaptım?",
+  "summary": "Canlı satranç maçınızı yerel Stockfish ile izler ve vahim hata yaptığınız anda bildirir. Hiçbir veri tarayıcınızdan çıkmaz.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

@@ -1,0 +1,1 @@
+Helyi Stockfish motorral figyeli az élő sakkjátszmádat, és azonnal jelzi a baklövéseket. Semmilyen adat nem hagyja el a böngészőt.

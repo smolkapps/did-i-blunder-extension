@@ -1,0 +1,1 @@
+Volgt je live schaakpartij met lokale Stockfish en meldt blunders direct. Geen enkele zet of stelling verlaat je browser.

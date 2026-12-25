@@ -1,0 +1,92 @@
+{
+  "appName": {
+    "message": "Vahim hata mı yaptım?",
+    "description": "Extension name shown in manifest, browser toolbar, and popup heading (max 45 Unicode chars)."
+  },
+  "appDesc": {
+    "message": "Canlı satranç maçınızı yerel Stockfish ile izler ve vahim hata yaptığınız anda bildirir. Hiçbir veri tarayıcınızdan çıkmaz.",
+    "description": "Short extension summary in manifest.json and store header (max 132 Unicode chars)."
+  },
+  "popupSubtitle": {
+    "message": "Yerel Stockfish maçınızı izler. Veriler tarayıcıdan çıkmaz.",
+    "description": "Privacy and local-engine subtitle shown under the popup title."
+  },
+  "settingEnabled": {
+    "message": "Etkin",
+    "description": "Toggle label enabling or pausing live move evaluation."
+  },
+  "settingAnnounceOpponent": {
+    "message": "Rakip hamlelerini bildir",
+    "description": "Toggle label enabling toast notifications for opponent mistakes and blunders."
+  },
+  "settingEngineDepth": {
+    "message": "Motor derinliği: $DEPTH$",
+    "description": "Range slider label displaying current Stockfish search depth.",
+    "placeholders": {
+      "depth": {
+        "content": "$1",
+        "example": "13"
+      }
+    }
+  },
+  "thresholdsLegend": {
+    "message": "Eşikler (santipiyon)",
+    "description": "Fieldset legend for centipawn-loss classification thresholds."
+  },
+  "severityOk": {
+    "message": "Tamam",
+    "description": "Label for a sound move with no significant centipawn loss."
+  },
+  "severityInaccuracy": {
+    "message": "İsabetsizlik",
+    "description": "Chess annotation term for an inaccuracy (?!)."
+  },
+  "severityMistake": {
+    "message": "Hata",
+    "description": "Chess annotation term for a mistake (?)."
+  },
+  "severityBlunder": {
+    "message": "Vahim hata",
+    "description": "Chess annotation term for a blunder (??)."
+  },
+  "playerYou": {
+    "message": "Siz",
+    "description": "Label referring to the user in move judgment toasts."
+  },
+  "playerOpponent": {
+    "message": "Rakip",
+    "description": "Label referring to the opponent in move judgment toasts."
+  },
+  "toastHeadline": {
+    "message": "$PLAYER$: $JUDGMENT$",
+    "description": "Headline combining mover label and move judgment severity.",
+    "placeholders": {
+      "player": {
+        "content": "$1",
+        "example": "You"
+      },
+      "judgment": {
+        "content": "$2",
+        "example": "Blunder"
+      }
+    }
+  },
+  "labelEvaluation": {
+    "message": "Değerlendirme",
+    "description": "Chess term for engine position evaluation."
+  },
+  "labelBestMove": {
+    "message": "En iyi hamle",
+    "description": "Chess term for the engine's recommended best move."
+  },
+  "toastBestMove": {
+    "message": "En iyi hamle: $MOVE$",
+    "description": "Toast line showing the engine's best UCI move.",
+    "placeholders": {
+      "move": {
+        "content": "$1",
+        "example": "e2e4"
+      }
+    }
+  }
+}

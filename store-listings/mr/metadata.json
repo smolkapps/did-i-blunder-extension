@@ -1,0 +1,8 @@
+{
+  "locale": "mr",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "माझी मोठी चूक झाली का?",
+  "summary": "स्थानिक Stockfish इंजिनद्वारे तुमच्या थेट बुद्धिबळ डावावर लक्ष ठेवते आणि मोठी चूक होताच कळवते. कोणताही डेटा बाहेर जात नाही.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

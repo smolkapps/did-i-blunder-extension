@@ -1,0 +1,8 @@
+{
+  "locale": "zh_CN",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "刚才走出败着了吗？",
+  "summary": "使用本地 Stockfish 引擎实时监测你的国际象棋对局，走出败着时立即提醒。所有棋局数据均不会离开浏览器。",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

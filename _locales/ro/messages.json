@@ -1,0 +1,92 @@
+{
+  "appName": {
+    "message": "Am făcut o gafă?",
+    "description": "Extension name shown in manifest, browser toolbar, and popup heading (max 45 Unicode chars)."
+  },
+  "appDesc": {
+    "message": "Urmărește partida ta de șah în direct cu Stockfish local și semnalează pe loc orice gafă. Nicio dată nu părăsește browserul.",
+    "description": "Short extension summary in manifest.json and store header (max 132 Unicode chars)."
+  },
+  "popupSubtitle": {
+    "message": "Stockfish local îți analizează jocul. Nimic nu părăsește browserul.",
+    "description": "Privacy and local-engine subtitle shown under the popup title."
+  },
+  "settingEnabled": {
+    "message": "Activat",
+    "description": "Toggle label enabling or pausing live move evaluation."
+  },
+  "settingAnnounceOpponent": {
+    "message": "Anunță mutările adversarului",
+    "description": "Toggle label enabling toast notifications for opponent mistakes and blunders."
+  },
+  "settingEngineDepth": {
+    "message": "Adâncime motor: $DEPTH$",
+    "description": "Range slider label displaying current Stockfish search depth.",
+    "placeholders": {
+      "depth": {
+        "content": "$1",
+        "example": "13"
+      }
+    }
+  },
+  "thresholdsLegend": {
+    "message": "Praguri (centipioni)",
+    "description": "Fieldset legend for centipawn-loss classification thresholds."
+  },
+  "severityOk": {
+    "message": "OK",
+    "description": "Label for a sound move with no significant centipawn loss."
+  },
+  "severityInaccuracy": {
+    "message": "Inexactitate",
+    "description": "Chess annotation term for an inaccuracy (?!)."
+  },
+  "severityMistake": {
+    "message": "Greșeală",
+    "description": "Chess annotation term for a mistake (?)."
+  },
+  "severityBlunder": {
+    "message": "Gafă",
+    "description": "Chess annotation term for a blunder (??)."
+  },
+  "playerYou": {
+    "message": "Tu",
+    "description": "Label referring to the user in move judgment toasts."
+  },
+  "playerOpponent": {
+    "message": "Adversar",
+    "description": "Label referring to the opponent in move judgment toasts."
+  },
+  "toastHeadline": {
+    "message": "$PLAYER$: $JUDGMENT$",
+    "description": "Headline combining mover label and move judgment severity.",
+    "placeholders": {
+      "player": {
+        "content": "$1",
+        "example": "You"
+      },
+      "judgment": {
+        "content": "$2",
+        "example": "Blunder"
+      }
+    }
+  },
+  "labelEvaluation": {
+    "message": "Evaluare",
+    "description": "Chess term for engine position evaluation."
+  },
+  "labelBestMove": {
+    "message": "Cea mai bună mutare",
+    "description": "Chess term for the engine's recommended best move."
+  },
+  "toastBestMove": {
+    "message": "Cea mai bună mutare: $MOVE$",
+    "description": "Toast line showing the engine's best UCI move.",
+    "placeholders": {
+      "move": {
+        "content": "$1",
+        "example": "e2e4"
+      }
+    }
+  }
+}

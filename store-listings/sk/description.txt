@@ -1,0 +1,10 @@
+Urobil som hrubú chybu? monitoruje vašu šachovnicu naživo a okamžite vás upozorní, keď ťah výrazne stratí výhodu, pomocou lokálneho motora Stockfish priamo v prehliadači.
+
+Funkcie:
+• Automatická detekcia farby figúr a pozície na Lichess, Chess.com a Chessable.
+• Lokálne Hodnotenie po každom ťahu prepočítané z pohľadu hráča, ktorý práve ťahal.
+• Rýchle upozornenia na obrazovke pre Nepresnosť (?!), Chyba (?) a Hrubá chyba (??) spolu so zmenou poľa Hodnotenie a tipom Najlepší ťah.
+• Prispôsobiteľné nastavenia: zapnutie analýzy, hlásenie chýb súpera, Hĺbka motora (4–22) a prahy v centipešiakoch.
+
+Súkromie:
+• 100 % lokálny výpočet v prehliadači bez odosielania akýchkoľvek údajov.

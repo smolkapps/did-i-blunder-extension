@@ -1,0 +1,10 @@
+War das ein Patzer? beobachtet dein Schachbrett während laufender Partien und warnt dich sofort, wenn ein Zug deutlich an Stellungswert verliert – berechnet durch eine lokale Stockfish-Engine direkt im Browser.
+
+Funktionen:
+• Automatische Farberkennung und Stellungserfassung auf Lichess, Chess.com und Chessable.
+• Lokale Stockfish-Bewertung nach jedem Halbzug aus Sicht der ziehenden Seite.
+• Kompakte Einblendung bei Ungenauigkeit (?!), Fehler (?) oder Patzer (??) inklusive Änderung der Bewertung und verpasstem Besten Zug (Bester Zug).
+• Einstellbares Popup: Analyse ein- oder ausschalten, gegnerische Züge melden, Suchtiefe (4–22) wählen und Schwellenwerte in Centipawns anpassen.
+
+Datenschutz:
+• 100 % lokale Berechnung im Browser. Keine Stellungen, Züge oder Nutzungsdaten werden übertragen.

@@ -1,0 +1,8 @@
+{
+  "locale": "ru",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Это был зевок?",
+  "summary": "Следит за вашей шахматной партией через локальный Stockfish и мгновенно сообщает про зевок. Данные не покидают браузер.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

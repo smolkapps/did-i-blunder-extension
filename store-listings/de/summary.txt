@@ -1,0 +1,1 @@
+Überwacht deine Live-Schachpartie per lokalem Stockfish und meldet Patzer sofort. Keine Spieldaten verlassen deinen Browser.

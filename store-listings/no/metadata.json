@@ -1,0 +1,8 @@
+{
+  "locale": "no",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Gjorde jeg en tabbe?",
+  "summary": "Følger sjakkpartiet ditt direkte med lokal Stockfish og varsler med en gang du gjør en tabbe. Ingen data forlater nettleseren.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

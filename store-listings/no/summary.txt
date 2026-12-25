@@ -1,0 +1,1 @@
+Følger sjakkpartiet ditt direkte med lokal Stockfish og varsler med en gang du gjør en tabbe. Ingen data forlater nettleseren.

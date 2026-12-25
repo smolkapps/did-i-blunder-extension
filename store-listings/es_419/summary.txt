@@ -1,0 +1,1 @@
+Analiza tu partida de ajedrez en vivo con Stockfish local y te avisa al instante si cometes un error grave. Todo queda local.

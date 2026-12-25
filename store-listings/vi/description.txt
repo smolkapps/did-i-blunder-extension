@@ -1,0 +1,10 @@
+Tôi vừa đi sai lầm nặng? theo dõi bàn cờ vua trực tiếp của bạn và cảnh báo ngay khoảnh khắc một nước cờ làm tụt thế trận, sử dụng engine Stockfish chạy cục bộ ngay trong trình duyệt.
+
+Tính năng chính:
+• Tự động nhận diện màu quân và đọc thế cờ trên Lichess, Chess.com và Chessable.
+• Đánh giá Stockfish cục bộ sau mỗi nước đi theo góc nhìn của bên vừa đi.
+• Thông báo gọn ở góc màn hình phân loại Không chính xác (?!), Sai lầm (?) và Sai lầm nghiêm trọng (??), kèm mức chênh lệch Đánh giá và Nước đi tốt nhất.
+• Tùy chỉnh linh hoạt: bật/tắt theo dõi, báo lỗi của đối thủ, chỉnh Độ sâu engine (4–22) và đặt ngưỡng centipawn.
+
+Quyền riêng tư:
+• Phân tích cục bộ 100%. Không thế cờ hay nước đi nào rời khỏi trình duyệt của bạn.

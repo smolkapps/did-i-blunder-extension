@@ -1,0 +1,8 @@
+{
+  "locale": "gu",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "શું મેં ગંભીર ભૂલ કરી?",
+  "summary": "સ્થાનિક Stockfish એન્જિનથી તમારી લાઇવ ચેસ રમત તપાસે છે અને ગંભીર ભૂલ થતાં જ તરત જણાવે છે. કોઈ ડેટા બ્રાઉઝરની બહાર જતો નથી.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

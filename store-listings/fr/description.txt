@@ -1,0 +1,10 @@
+Ai-je fait une gaffe ? observe votre échiquier en direct et vous avertit dès qu’un coup fait chuter votre position, grâce à un moteur Stockfish exécuté localement dans votre navigateur.
+
+Points clés :
+• Détection automatique de votre couleur et lecture de la position sur Lichess, Chess.com et Chessable.
+• Évaluation UCI locale après chaque demi-coup, rapportée au point de vue du joueur qui vient de jouer.
+• Notifications discrètes classant les pertes en Imprécision (?!), Erreur (?) ou Gaffe (??), avec l’écart d’Évaluation et le Meilleur coup manqué.
+• Réglages dans la fenêtre d’extension : activation rapide, suivi des coups adverses, Profondeur du moteur (4–22) et seuils personnalisables en centipions.
+
+Confidentialité :
+• Analyse 100 % locale. Aucune position, aucun coup ni aucune donnée de navigation ne quittent votre appareil.

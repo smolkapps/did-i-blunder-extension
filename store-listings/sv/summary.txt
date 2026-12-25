@@ -1,0 +1,1 @@
+Följer ditt schackparti live med lokal Stockfish och varnar direkt vid en tabbe. Ingen speldata lämnar din webbläsare.

@@ -1,0 +1,8 @@
+{
+  "locale": "pt_BR",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Cometi um erro grave?",
+  "summary": "Acompanha sua partida de xadrez ao vivo com Stockfish local e avisa na hora quando há um erro grave. Nenhum dado sai do navegador.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

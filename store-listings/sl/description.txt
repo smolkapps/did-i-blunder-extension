@@ -1,0 +1,10 @@
+Sem naredil hudo napako? v živo spremlja vašo šahovnico in vas takoj opozori, ko poteza občutno poslabša položaj, s pomočjo lokalnega pogona Stockfish v brskalniku.
+
+Ključne lastnosti:
+• Samodejno zaznavanje vaše barve in postavitve na Lichess, Chess.com ter Chessable.
+• Lokalna Ocena po vsaki potezi z vidika igralca, ki je pravkar povlekel potezo.
+• Takojšnja obvestila v kotu zaslona za Nenatančnost (?!), Napaka (?) in Huda napaka (??), vključno s spremembo vrednosti Ocena ter predlogom Najboljša poteza.
+• Nastavitve v pojavnem oknu: vklop ali izklop, prikaz napak nasprotnika, Globina motorja (4–22) in meje v centikmetih.
+
+Zasebnost:
+• 100-odstotno lokalno delovanje. Nobena pozicija ali poteza ne zapusti vašega brskalnika.

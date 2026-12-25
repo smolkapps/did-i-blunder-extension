@@ -1,0 +1,8 @@
+{
+  "locale": "ms",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Adakah Saya Buat Kesilapan Besar?",
+  "summary": "Memantau permainan catur langsung anda dengan Stockfish tempatan dan memaklumkan kesilapan besar serta-merta. Tiada data keluar.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

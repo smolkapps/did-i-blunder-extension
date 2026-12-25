@@ -1,0 +1,10 @@
+¿Cometí un error grave? supervisa tu partida de ajedrez en vivo y te alerta al instante cuando una jugada pierde ventaja importante, usando un motor Stockfish local en tu navegador.
+
+Funciones principales:
+• Detección automática de tus piezas y lectura del tablero en Lichess, Chess.com y Chessable.
+• Evaluación jugada a jugada desde la perspectiva del jugador que acaba de mover.
+• Notificaciones discretas en la esquina para Imprecisión (?!), Error (?) y Error grave (??), con la diferencia de Evaluación y la Mejor jugada omitida.
+• Configuración flexible: activa o desactiva avisos, incluye jugadas del oponente, ajusta la Profundidad del motor (4–22) y define los umbrales en centipeones.
+
+Privacidad:
+• Procesamiento 100 % local en tu computadora. Ninguna posición ni movimiento se envía a servidores externos.

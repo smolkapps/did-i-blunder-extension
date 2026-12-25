@@ -1,0 +1,10 @@
+Adakah Saya Buat Kesilapan Besar? memerhati papan catur langsung anda dan memberi amaran sebaik sahaja sesuatu langkah merugikan kedudukan, menggunakan enjin Stockfish tempatan di dalam pelayar anda.
+
+Ciri utama:
+• Pengesanan warna buah dan kedudukan papan secara automatik di Lichess, Chess.com dan Chessable.
+• Penilaian Stockfish tempatan selepas setiap langkah mengikut sudut pandang pemain yang bergerak.
+• Pemberitahuan segera bagi Kurang tepat (?!), Kesilapan (?) dan Kesilapan besar (??), bersama perubahan Penilaian serta Langkah terbaik.
+• Tetapan mudah: aktifkan atau hentikan analisis, paparkan kesilapan lawan, laraskan Kedalaman enjin (4–22) dan sesuaikan ambang sentipion.
+
+Privasi:
+• Analisis 100% tempatan. Tiada kedudukan papan atau langkah permainan meninggalkan pelayar anda.

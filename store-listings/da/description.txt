@@ -1,0 +1,10 @@
+Lavede jeg en brøler? overvåger dit skakbræt under live-partier og advarer dig i samme øjeblik et træk taber afgørende terræn, drevet af en lokal Stockfish-motor direkte i browseren.
+
+Funktioner:
+• Automatisk registrering af brikfarve og stilling på Lichess, Chess.com og Chessable.
+• Lokal Stockfish-Evaluering efter hvert træk, regnet fra spilleren i trækkets synsvinkel.
+• Diskrete beskeder på siden for Unøjagtighed (?!), Fejl (?) og Brøler (??) med ændring i Evaluering og Bedste træk.
+• Indstillinger i værktøjslinjen: slå til og fra, vis modstanderens fejl, vælg Motordybde (4–22) og tilpas grænser i centibønder.
+
+Privatliv:
+• 100 % lokal beregning. Ingen stillinger eller træk forlader nogensinde din enhed.

@@ -1,0 +1,10 @@
+Gjorde jag en tabbe? övervakar ditt schackbräde i realtid och meddelar dig direkt när ett drag tappar tydligt i ställning, med hjälp av en lokal Stockfish-motor i webbläsaren.
+
+Funktioner:
+• Automatisk färg- och ställningsavläsning på Lichess, Chess.com och Chessable.
+• Lokal Stockfish-Utvärdering efter varje drag ur spelarens perspektiv.
+• Tydliga hörnotiser som klassificerar Inexakthet (?!), Misstag (?) och Tabbe (??) med skillnad i Utvärdering samt Bästa drag.
+• Smidiga inställningar: slå på eller av, visa motståndarens drag, justera Motordjup (4–22) och ändra gränsvärden i centibönder.
+
+Integritet:
+• 100 % lokal analys. Inga ställningar eller drag skickas utanför din webbläsare.

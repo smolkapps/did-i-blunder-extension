@@ -1,0 +1,8 @@
+{
+  "locale": "zh_TW",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "剛才走出敗著了嗎？",
+  "summary": "透過本機 Stockfish 引擎即時監測你的西洋棋對局，出現敗著時立即提醒。任何對局資料都不會離開瀏覽器。",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

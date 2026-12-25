@@ -1,0 +1,1 @@
+Seuraa shakkipeliäsi livenä paikallisella Stockfish-moottorilla ja ilmoittaa heti vakavasta virheestä. Data pysyy selaimessa.

@@ -1,0 +1,10 @@
+Cometi um erro grave? acompanha seu tabuleiro de xadrez ao vivo e alerta imediatamente quando um lance derruba sua posição, usando uma engine Stockfish local dentro do navegador.
+
+Como funciona:
+• Identificação automática da sua cor e leitura da posição no Lichess, Chess.com e Chessable.
+• Avaliação local via UCI após cada lance, normalizada para quem acabou de jogar.
+• Alertas rápidos no canto da tela classificando Imprecisão (?!), Erro (?) e Erro grave (??), com a queda de Avaliação e o Melhor lance sugerido.
+• Controles completos no menu: ative ou pause os avisos, acompanhe lances do adversário, ajuste a Profundidade da engine (4–22) e configure os limites em centipeões.
+
+Privacidade:
+• Análise 100% local. Nenhuma posição, lance ou histórico de jogo sai do seu navegador.

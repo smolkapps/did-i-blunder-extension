@@ -1,0 +1,8 @@
+{
+  "locale": "en_GB",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Did I Blunder?",
+  "summary": "Watches your live chess game and alerts you the instant you blunder using a local Stockfish engine. No data leaves your browser.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

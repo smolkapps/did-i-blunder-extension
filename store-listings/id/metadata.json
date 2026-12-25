@@ -1,0 +1,8 @@
+{
+  "locale": "id",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Apakah Saya Blunder?",
+  "summary": "Memantau partai catur langsung Anda dengan Stockfish lokal dan memberi tahu saat Anda blunder. Tidak ada data keluar dari browser.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

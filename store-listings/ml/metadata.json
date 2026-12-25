@@ -1,0 +1,8 @@
+{
+  "locale": "ml",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "ഗുരുതര പിഴവ് പറ്റിയോ?",
+  "summary": "ലോക്കൽ Stockfish ഉപയോഗിച്ച് നിങ്ങളുടെ ലൈവ് ചെസ്സ് കളി നിരീക്ഷിച്ച് ഗുരുതര പിഴവ് ഉടൻ അറിയിക്കുന്നു. ഡാറ്റ പുറത്തുപോകില്ല.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

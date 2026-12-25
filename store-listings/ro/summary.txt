@@ -1,0 +1,1 @@
+Urmărește partida ta de șah în direct cu Stockfish local și semnalează pe loc orice gafă. Nicio dată nu părăsește browserul.

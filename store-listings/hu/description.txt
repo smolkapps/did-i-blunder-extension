@@ -1,0 +1,10 @@
+A Baklövést követtem el? élőben követi a sakktábládat, és abban a pillanatban figyelmeztet, amikor egy lépés komoly előnyt veszít – mindezt helyi Stockfish motorral a böngésződben.
+
+Főbb jellemzők:
+• Automatikus szín- és állásfelismerés Lichess, Chess.com és Chessable oldalakon.
+• Helyi Stockfish Értékelés minden lépés után, a lépő fél szemszögéből.
+• Azonnali sarokértesítések Pontatlanság (?!), Hiba (?) és Baklövés (??) esetén, az Értékelés változásával és az elszalasztott Legjobb lépés megjelölésével.
+• Rugalmas beállítások: elemzés ki- és bekapcsolása, ellenfél lépéseinek jelzése, Elemzési mélység (4–22) és centigyalog küszöbök.
+
+Adatvédelem:
+• 100%-ban helyi feldolgozás. Sem állások, sem lépések nem kerülnek ki a böngésződből.

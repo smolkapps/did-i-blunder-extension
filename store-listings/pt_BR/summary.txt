@@ -1,0 +1,1 @@
+Acompanha sua partida de xadrez ao vivo com Stockfish local e avisa na hora quando há um erro grave. Nenhum dado sai do navegador.

@@ -78,7 +78,12 @@ async function onBoardChange(): Promise<void> {
 
   try {
     const move = await tracker.onPosition(fen);
-    if (move) showJudgment(move.judgment, { isMine: move.isMine });
+    if (move) {
+      showJudgment(move.judgment, {
+        isMine: move.isMine,
+        bestMove: move.bestMove,
+      });
+    }
   } catch (err) {
     console.debug("[did-i-blunder] eval failed:", err);
   }

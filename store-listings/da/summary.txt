@@ -1,0 +1,1 @@
+Følger dit live skakparti med lokal Stockfish og giver besked med det samme ved en brøler. Ingen data forlader din browser.

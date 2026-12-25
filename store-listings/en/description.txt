@@ -1,0 +1,10 @@
+Did I Blunder? monitors your live chess board and alerts you the moment a move drops significant evaluation, powered by a local Stockfish engine running inside your browser.
+
+How it works:
+• Automatic colour and board detection on Lichess, Chess.com, and Chessable.
+• Local UCI Stockfish evaluation after every ply, normalized to the mover's perspective.
+• Instant corner toast notifications classifying moves as Inaccuracy (?!), Mistake (?), or Blunder (??), showing the evaluation swing and missed Best move when available.
+• Configurable settings in the toolbar popup: toggle monitoring, optionally announce opponent mistakes, adjust Engine depth (4–22), and customize centipawn thresholds.
+
+Privacy:
+• 100% local in-browser analysis. Zero board positions, moves, or telemetry ever leave your device.

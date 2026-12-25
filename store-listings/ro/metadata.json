@@ -1,0 +1,8 @@
+{
+  "locale": "ro",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Am făcut o gafă?",
+  "summary": "Urmărește partida ta de șah în direct cu Stockfish local și semnalează pe loc orice gafă. Nicio dată nu părăsește browserul.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

@@ -1,0 +1,8 @@
+{
+  "locale": "ar",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "هل ارتكبت خطأً فادحاً؟",
+  "summary": "يراقب مباراتك الحية في الشطرنج بمحرك Stockfish محلي وينبهك فوراً عند وقوع خطأ فادح. لا تغادر أي بيانات متصفحك.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

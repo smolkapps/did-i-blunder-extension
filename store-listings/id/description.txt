@@ -1,0 +1,10 @@
+Apakah Saya Blunder? memantau papan catur langsung Anda dan memberi peringatan seketika saat sebuah langkah kehilangan posisi secara signifikan, ditenagai engine Stockfish lokal di dalam browser.
+
+Fitur utama:
+• Deteksi warna buah dan pembacaan posisi otomatis di Lichess, Chess.com, serta Chessable.
+• Evaluasi UCI lokal setelah setiap langkah dari sudut pandang pemain yang baru melangkah.
+• Notifikasi sudut layar untuk Ketidakakuratan (?!), Kesalahan (?), dan Blunder (??), lengkap dengan selisih Evaluasi serta Langkah terbaik.
+• Pengaturan lengkap di popup: aktifkan/nonaktifkan pemantauan, tampilkan kesalahan lawan, atur Kedalaman engine (4–22), dan ubah ambang centipawn.
+
+Privasi:
+• Analisis 100% lokal di perangkat Anda. Tidak ada posisi atau riwayat langkah yang dikirim keluar browser.

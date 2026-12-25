@@ -1,0 +1,8 @@
+{
+  "locale": "sk",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Urobil som hrubú chybu?",
+  "summary": "Sleduje vašu živú šachovú partiu cez lokálny Stockfish a ihneď upozorní na hrubú chybu. Žiadne dáta neopúšťajú prehliadač.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

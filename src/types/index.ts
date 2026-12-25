@@ -42,6 +42,8 @@ export interface EngineEvaluation {
   fen: string;
   depth: number;
   raw: RawEval;
+  /** Best UCI move recommended by the engine for this position, if reported. */
+  bestMove?: string;
 }
 
 /** Abstraction over Stockfish so logic is testable with a mock. */

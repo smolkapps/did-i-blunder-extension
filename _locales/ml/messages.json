@@ -1,0 +1,92 @@
+{
+  "appName": {
+    "message": "ഗുരുതര പിഴവ് പറ്റിയോ?",
+    "description": "Extension name shown in manifest, browser toolbar, and popup heading (max 45 Unicode chars)."
+  },
+  "appDesc": {
+    "message": "ലോക്കൽ Stockfish ഉപയോഗിച്ച് നിങ്ങളുടെ ലൈവ് ചെസ്സ് കളി നിരീക്ഷിച്ച് ഗുരുതര പിഴവ് ഉടൻ അറിയിക്കുന്നു. ഡാറ്റ പുറത്തുപോകില്ല.",
+    "description": "Short extension summary in manifest.json and store header (max 132 Unicode chars)."
+  },
+  "popupSubtitle": {
+    "message": "ലോക്കൽ Stockfish കളി വിലയിരുത്തുന്നു. ഡാറ്റ ബ്രൗസറിൽ തുടരുന്നു.",
+    "description": "Privacy and local-engine subtitle shown under the popup title."
+  },
+  "settingEnabled": {
+    "message": "സജീവം",
+    "description": "Toggle label enabling or pausing live move evaluation."
+  },
+  "settingAnnounceOpponent": {
+    "message": "എതിരാളിയുടെ നീക്കങ്ങളും അറിയിക്കുക",
+    "description": "Toggle label enabling toast notifications for opponent mistakes and blunders."
+  },
+  "settingEngineDepth": {
+    "message": "എഞ്ചിൻ ആഴം: $DEPTH$",
+    "description": "Range slider label displaying current Stockfish search depth.",
+    "placeholders": {
+      "depth": {
+        "content": "$1",
+        "example": "13"
+      }
+    }
+  },
+  "thresholdsLegend": {
+    "message": "പരിധികൾ (സെന്റിപോൺ)",
+    "description": "Fieldset legend for centipawn-loss classification thresholds."
+  },
+  "severityOk": {
+    "message": "ശരി",
+    "description": "Label for a sound move with no significant centipawn loss."
+  },
+  "severityInaccuracy": {
+    "message": "സൂക്ഷ്മപിഴവ്",
+    "description": "Chess annotation term for an inaccuracy (?!)."
+  },
+  "severityMistake": {
+    "message": "പിഴവ്",
+    "description": "Chess annotation term for a mistake (?)."
+  },
+  "severityBlunder": {
+    "message": "ഗുരുതര പിഴവ്",
+    "description": "Chess annotation term for a blunder (??)."
+  },
+  "playerYou": {
+    "message": "നിങ്ങൾ",
+    "description": "Label referring to the user in move judgment toasts."
+  },
+  "playerOpponent": {
+    "message": "എതിരാളി",
+    "description": "Label referring to the opponent in move judgment toasts."
+  },
+  "toastHeadline": {
+    "message": "$PLAYER$: $JUDGMENT$",
+    "description": "Headline combining mover label and move judgment severity.",
+    "placeholders": {
+      "player": {
+        "content": "$1",
+        "example": "You"
+      },
+      "judgment": {
+        "content": "$2",
+        "example": "Blunder"
+      }
+    }
+  },
+  "labelEvaluation": {
+    "message": "വിലയിരുത്തൽ",
+    "description": "Chess term for engine position evaluation."
+  },
+  "labelBestMove": {
+    "message": "മികച്ച നീക്കം",
+    "description": "Chess term for the engine's recommended best move."
+  },
+  "toastBestMove": {
+    "message": "മികച്ച നീക്കം: $MOVE$",
+    "description": "Toast line showing the engine's best UCI move.",
+    "placeholders": {
+      "move": {
+        "content": "$1",
+        "example": "e2e4"
+      }
+    }
+  }
+}

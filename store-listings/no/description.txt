@@ -1,0 +1,10 @@
+Gjorde jeg en tabbe? følger med på sjakkbrettet ditt i sanntid og sier ifra straks et trekk taper stor fordel, ved hjelp av en lokal Stockfish-motor som kjører i nettleseren.
+
+Hovedfunksjoner:
+• Automatisk farge- og stillingslesing på Lichess, Chess.com og Chessable.
+• Lokal Stockfish-Evaluering etter hvert trekk, normalisert til spilleren som nettopp flyttet.
+• Raske varsler i hjørnet for Unøyaktighet (?!), Feil (?) og Tabbe (??), med utslag i Evaluering og Beste trekk.
+• Fleksible valg i menyen: skru av og på, vis motstanderens feil, juster Motordybde (4–22) og tilpass terskler i centibønder.
+
+Personvern:
+• 100 % lokal analyse i nettleseren. Ingen trekk eller stillinger sendes ut.

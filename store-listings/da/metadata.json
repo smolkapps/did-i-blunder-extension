@@ -1,0 +1,8 @@
+{
+  "locale": "da",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Lavede jeg en brøler?",
+  "summary": "Følger dit live skakparti med lokal Stockfish og giver besked med det samme ved en brøler. Ingen data forlader din browser.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

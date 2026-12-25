@@ -1,0 +1,10 @@
+He fet un error greu? supervisa el teu tauler d’escacs en directe i t’avisa tan bon punt una jugada perd avantatge, amb un motor Stockfish local dins del navegador.
+
+Característiques:
+• Detecció automàtica del teu color i de la posició a Lichess, Chess.com i Chessable.
+• Avaluació amb Stockfish local després de cada jugada des del punt de vista de qui mou.
+• Avisos immediats en pantalla per a Imprecisió (?!), Error (?) i Error greu (??), amb el canvi d’Avaluació i la Millor jugada disponible.
+• Opcions configurables: activa o atura l’anàlisi, anuncia les errades del rival, ajusta la Profunditat del motor (4–22) i defineix els llindars en centipeons.
+
+Privadesa:
+• Anàlisi 100% local al navegador. Cap posició ni jugada s’envia a cap servidor.

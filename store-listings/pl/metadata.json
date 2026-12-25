@@ -1,0 +1,8 @@
+{
+  "locale": "pl",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Czy to był poważny błąd?",
+  "summary": "Śledzi Twoją partię szachów na żywo przez lokalny Stockfish i od razu zgłasza poważny błąd. Żadne dane nie opuszczają przeglądarki.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

@@ -1,0 +1,8 @@
+{
+  "locale": "it",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Ho fatto un errore grave?",
+  "summary": "Segue la tua partita di scacchi dal vivo con Stockfish locale e segnala subito ogni errore grave. Nessun dato esce dal browser.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

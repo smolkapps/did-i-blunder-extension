@@ -90,6 +90,7 @@ Everything that can be tested without a browser is, via `vitest`:
 | `chesscom.ts` | `square-FR` parsing + visual mapping (both orientations) |
 | `material.ts` | bundled engine's material eval |
 | `settings.ts` | settings merge/clamp + storage round-trip |
+| `i18n.ts` / `_locales/` | 45-locale WebExtension i18n (`chrome.i18n` / `browser.i18n`), RTL Bidi isolation, CWS/AMO store listings |
 | content helpers | chessground geometry reader, toast HTML |
 
 ## Privacy

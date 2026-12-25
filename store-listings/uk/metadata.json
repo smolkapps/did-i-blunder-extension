@@ -1,0 +1,8 @@
+{
+  "locale": "uk",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Чи це був позіх?",
+  "summary": "Стежить за вашою шаховою партією наживо через локальний Stockfish і миттєво сповіщає про позіх. Дані не залишають браузер.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

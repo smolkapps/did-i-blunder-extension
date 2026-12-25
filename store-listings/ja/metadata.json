@@ -1,0 +1,8 @@
+{
+  "locale": "ja",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "今のは大悪手？",
+  "summary": "ローカルStockfishが対局中のチェス盤を監視し、大悪手を指した瞬間に通知します。対局データはブラウザ外へ送信されません。",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

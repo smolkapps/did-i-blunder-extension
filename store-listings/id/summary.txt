@@ -1,0 +1,1 @@
+Memantau partai catur langsung Anda dengan Stockfish lokal dan memberi tahu saat Anda blunder. Tidak ada data keluar dari browser.

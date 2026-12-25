@@ -1,0 +1,10 @@
+Udělal jsem hrubou chybu? sleduje vaši šachovnici během živé partie a okamžitě upozorní na tah, který výrazně zhorší pozici, pomocí lokálního motoru Stockfish přímo v prohlížeči.
+
+Hlavní funkce:
+• Automatické rozpoznání barvy figur a pozice na Lichess, Chess.com a Chessable.
+• Lokální Hodnocení Stockfish po každém půltahu z pohledu hráče na tahu.
+• Okamžitá upozornění rozlišující Nepřesnost (?!), Chyba (?) a Hrubá chyba (??), včetně změny Hodnocení a doporučení Nejlepší tah.
+• Nastavení v panelu rozšíření: zapnutí/vypnutí, sledování chyb soupeře, Hloubka propočtu (4–22) a vlastní prahy v centipěšcích.
+
+Soukromí:
+• 100% lokální analýza. Žádné pozice ani tahy neopouštějí váš prohlížeč.

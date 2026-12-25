@@ -1,0 +1,10 @@
+Vahim hata mı yaptım?, canlı satranç tahtanızı takip eder ve bir hamle konum değerini ciddi biçimde düşürdüğü anda tarayıcınızdaki yerel Stockfish motoruyla sizi uyarır.
+
+Öne çıkan özellikler:
+• Lichess, Chess.com ve Chessable üzerinde otomatik taş rengi ve konum algılama.
+• Her hamleden sonra hamleyi yapan tarafın bakış açısına göre yerel UCI Değerlendirme hesabı.
+• İsabetsizlik (?!), Hata (?) ve Vahim hata (??) sınıflandırmasını, Değerlendirme farkını ve kaçırılan En iyi hamle önerisini gösteren anlık bildirimler.
+• Esnek ayarlar: takibi açıp kapatın, rakip hatalarını görün, Motor derinliği (4–22) seçin ve santipiyon eşiklerini düzenleyin.
+
+Gizlilik:
+• %100 yerel analiz. Hiçbir konum, hamle veya oyun verisi cihazınızdan dışarı gönderilmez.

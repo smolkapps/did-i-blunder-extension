@@ -1,0 +1,8 @@
+{
+  "locale": "hi",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "क्या मैंने भारी चूक की?",
+  "summary": "लोकल Stockfish इंजन से आपके लाइव शतरंज खेल पर नज़र रखता है और भारी चूक होते ही तुरंत बताता है। कोई डेटा ब्राउज़र से बाहर नहीं जाता।",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

@@ -1,0 +1,8 @@
+{
+  "locale": "vi",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Tôi vừa đi sai lầm nặng?",
+  "summary": "Theo dõi ván cờ vua trực tiếp bằng Stockfish cục bộ và báo ngay khi bạn đi sai lầm nặng. Không dữ liệu nào rời trình duyệt.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

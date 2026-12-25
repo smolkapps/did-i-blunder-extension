@@ -1,0 +1,8 @@
+{
+  "locale": "ca",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "He fet un error greu?",
+  "summary": "Segueix la teva partida d’escacs en directe amb Stockfish local i t’avisa a l’instant de cada error greu. Cap dada surt.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

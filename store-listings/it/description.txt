@@ -1,0 +1,10 @@
+Ho fatto un errore grave? osserva la tua scacchiera in tempo reale e ti avvisa non appena una mossa peggiora sensibilmente la posizione, usando un motore Stockfish locale nel browser.
+
+Caratteristiche:
+• Rilevamento automatico del colore e della posizione su Lichess, Chess.com e Chessable.
+• Valutazione Stockfish locale dopo ogni mossa, normalizzata dal punto di vista di chi ha appena mosso.
+• Notifiche immediate per Imprecisione (?!), Errore (?) ed Errore grave (??), con lo scarto di Valutazione e la Mossa migliore consigliata.
+• Controlli rapidi nel popup: attiva o metti in pausa, mostra gli errori dell’avversario, regola la Profondità motore (4–22) e imposta le soglie in centipedoni.
+
+Privacy:
+• Analisi 100% locale. Nessuna posizione o mossa lascia mai il tuo dispositivo.

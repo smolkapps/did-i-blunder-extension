@@ -5,16 +5,17 @@ import { defineManifest } from "@crxjs/vite-plugin";
 // long-lived Stockfish engine) to evaluate positions.
 export default defineManifest({
   manifest_version: 3,
-  name: "Did I Blunder?",
+  default_locale: "en",
+  name: "__MSG_appName__",
   version: "1.0.0",
-  description:
-    "Watches your live chess game and tells you the instant you blunder, using a local Stockfish engine. No data leaves your browser.",
+  description: "__MSG_appDesc__",
   icons: {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png",
   },
   action: {
+    default_title: "__MSG_appName__",
     default_popup: "src/popup/index.html",
     default_icon: {
       "16": "icons/icon16.png",

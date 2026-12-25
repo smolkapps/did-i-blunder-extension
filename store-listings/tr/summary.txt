@@ -1,0 +1,1 @@
+Canlı satranç maçınızı yerel Stockfish ile izler ve vahim hata yaptığınız anda bildirir. Hiçbir veri tarayıcınızdan çıkmaz.

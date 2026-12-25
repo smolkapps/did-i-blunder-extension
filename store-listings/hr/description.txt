@@ -1,0 +1,10 @@
+Jesam li napravio grubu pogrešku? prati vašu šahovsku ploču uživo i upozorava vas čim potez osjetno pokvari poziciju, pomoću lokalnog motora Stockfish unutar preglednika.
+
+Glavne značajke:
+• Automatsko prepoznavanje boje figura i pozicije na Lichessu, Chess.comu i Chessableu.
+• Lokalna Procjena nakon svakog poteza iz perspektive igrača koji je odigrao potez.
+• Trenutne obavijesti na zaslonu za Netočnost (?!), Pogreška (?) i Gruba pogreška (??), uz prikaz promjene polja Procjena i prijedlog Najbolji potez.
+• Prilagodljive postavke: uključivanje analize, praćenje protivnikovih pogrešaka, Dubina motora (4–22) te pragovi u centipješacima.
+
+Privatnost:
+• 100 % lokalna obrada u pregledniku bez slanja pozicija ili poteza na poslužitelje.

@@ -1,0 +1,8 @@
+{
+  "locale": "he",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "האם עשיתי שגיאה חמורה?",
+  "summary": "עוקב אחר משחק השחמט החי שלך עם מנוע Stockfish מקומי ומתריע מיד על כל שגיאה חמורה. שום מידע לא יוצא מהדפדפן.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

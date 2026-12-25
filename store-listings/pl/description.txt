@@ -1,0 +1,10 @@
+Czy to był poważny błąd? obserwuje Twoją szachownicę na żywo i natychmiast ostrzega, gdy ruch powoduje wyraźną stratę w pozycji, korzystając z lokalnego silnika Stockfish w przeglądarce.
+
+Najważniejsze funkcje:
+• Automatyczne rozpoznawanie koloru bierek i pozycji na Lichess, Chess.com oraz Chessable.
+• Lokalna Ocena UCI po każdym posunięciu z perspektywy strony wykonującej ruch.
+• Czytelne powiadomienia oznaczające Niedokładność (?!), Błąd (?) oraz Poważny błąd (??) wraz ze zmianą pola Ocena i wskazaniem Najlepszy ruch.
+• Wygodne ustawienia: włączanie analizy, powiadomienia o ruchach przeciwnika, Głębokość silnika (4–22) oraz własne progi w centypionach.
+
+Prywatność:
+• W 100% lokalne działanie. Żadne pozycje ani posunięcia nie są wysyłane poza Twoją przeglądarkę.

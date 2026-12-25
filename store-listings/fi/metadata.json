@@ -1,0 +1,8 @@
+{
+  "locale": "fi",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Teinkö vakavan virheen?",
+  "summary": "Seuraa shakkipeliäsi livenä paikallisella Stockfish-moottorilla ja ilmoittaa heti vakavasta virheestä. Data pysyy selaimessa.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

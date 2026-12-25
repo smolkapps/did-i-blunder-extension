@@ -1,0 +1,8 @@
+{
+  "locale": "my",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "အမှားကြီး ရွှေ့မိပြီလား?",
+  "summary": "စက်တွင်း Stockfish ဖြင့် တိုက်ရိုက်စစ်တုရင်ပွဲကို စောင့်ကြည့်ပြီး အမှားကြီးရွှေ့မိချိန် ချက်ချင်းသတိပေးပါသည်။ ဒေတာအပြင်မထွက်ပါ။",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

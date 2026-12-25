@@ -1,0 +1,1 @@
+Sleduje vaši živou šachovou partii pomocí lokálního Stockfishe a ihned hlásí hrubé chyby. Žádná data neopouštějí prohlížeč.

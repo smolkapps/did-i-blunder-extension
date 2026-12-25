@@ -1,0 +1,1 @@
+Segueix la teva partida d’escacs en directe amb Stockfish local i t’avisa a l’instant de cada error greu. Cap dada surt.

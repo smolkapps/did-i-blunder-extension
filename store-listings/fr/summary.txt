@@ -1,0 +1,1 @@
+Suit votre partie d’échecs en direct avec Stockfish local et signale chaque gaffe instantanément. Aucune donnée ne sort.

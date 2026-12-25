@@ -1,0 +1,8 @@
+{
+  "locale": "sl",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Sem naredil hudo napako?",
+  "summary": "Spremlja vašo šahovsko partijo v živo z lokalnim Stockfishem in takoj javi hudo napako. Noben podatek ne zapusti brskalnika.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

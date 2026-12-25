@@ -10,7 +10,9 @@
     "prebuild": "node scripts/gen-icons.mjs",
     "build": "tsc --noEmit && vite build",
     "build:zip": "node scripts/gen-icons.mjs && vite build && node scripts/zip.mjs",
-    "test": "vitest run",
+    "test": "vitest run && python3 tests/test_extension_i18n.py",
+    "test:unit": "vitest run",
+    "test:i18n": "python3 tests/test_extension_i18n.py",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
   },

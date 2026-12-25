@@ -1,0 +1,8 @@
+{
+  "locale": "kn",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "ನಾನು ಗಂಭೀರ ತಪ್ಪು ಮಾಡಿದೆನೇ?",
+  "summary": "ಸ್ಥಳೀಯ Stockfish ಎಂಜಿನ್ ಮೂಲಕ ನಿಮ್ಮ ಲೈವ್ ಚೆಸ್ ಆಟವನ್ನು ಗಮನಿಸಿ ಗಂಭೀರ ತಪ್ಪು ತಕ್ಷಣ ತಿಳಿಸುತ್ತದೆ. ಯಾವುದೇ ಡೇಟಾ ಬ್ರೌಸರ್ ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

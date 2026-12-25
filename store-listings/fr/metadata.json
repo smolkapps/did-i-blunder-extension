@@ -1,0 +1,8 @@
+{
+  "locale": "fr",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Ai-je fait une gaffe ?",
+  "summary": "Suit votre partie d’échecs en direct avec Stockfish local et signale chaque gaffe instantanément. Aucune donnée ne sort.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

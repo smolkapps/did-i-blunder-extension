@@ -1,0 +1,1 @@
+Theo dõi ván cờ vua trực tiếp bằng Stockfish cục bộ và báo ngay khi bạn đi sai lầm nặng. Không dữ liệu nào rời trình duyệt.

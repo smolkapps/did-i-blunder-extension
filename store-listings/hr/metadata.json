@@ -1,0 +1,8 @@
+{
+  "locale": "hr",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "Jesam li napravio grubu pogrešku?",
+  "summary": "Prati vašu šahovsku partiju uživo uz lokalni Stockfish i odmah javlja grubu pogrešku. Nijedan podatak ne napušta preglednik.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

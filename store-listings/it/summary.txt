@@ -1,0 +1,1 @@
+Segue la tua partita di scacchi dal vivo con Stockfish locale e segnala subito ogni errore grave. Nessun dato esce dal browser.

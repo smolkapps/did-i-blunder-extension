@@ -1,0 +1,8 @@
+{
+  "locale": "te",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "నేను తీవ్ర తప్పిదం చేశానా?",
+  "summary": "లోకల్ Stockfish ఇంజిన్‌తో మీ లైవ్ చెస్ గేమ్‌ను గమనిస్తూ తీవ్ర తప్పిదం జరిగిన వెంటనే చెబుతుంది. డేటా బ్రౌజర్ దాటి వెళ్లదు.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}

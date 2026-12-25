@@ -1,0 +1,10 @@
+¿Cometí un error grave? observa tu tablero de ajedrez en directo y te avisa en cuanto una jugada pierde ventaja, utilizando un motor Stockfish local dentro de tu navegador.
+
+Características principales:
+• Detección automática de color y posición en Lichess, Chess.com y Chessable.
+• Evaluación con Stockfish local tras cada jugada, calculada desde el punto de vista de quien mueve.
+• Avisos inmediatos en pantalla que clasifican cada caída como Imprecisión (?!), Error (?) o Error grave (??), mostrando el cambio de Evaluación y la Mejor jugada disponible.
+• Ajustes rápidos: activa o pausa el análisis, muestra los fallos del rival, regula la Profundidad del motor (4–22) y personaliza los umbrales en centipeones.
+
+Privacidad:
+• Análisis 100 % local en tu ordenador. Ninguna posición ni jugada sale de tu navegador.

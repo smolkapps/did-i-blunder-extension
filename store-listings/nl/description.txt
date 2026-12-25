@@ -1,0 +1,10 @@
+Maakte ik een blunder? kijkt mee met je live schaakpartij en waarschuwt je zodra een zet veel waarde verliest, aangedreven door een lokale Stockfish-engine in je browser.
+
+Belangrijkste functies:
+• Automatische kleur- en bordherkenning op Lichess, Chess.com en Chessable.
+• Lokale UCI-Evaluatie na elke zet vanuit het perspectief van de speler aan zet.
+• Directe meldingen in de hoek voor Onnauwkeurigheid (?!), Fout (?) en Blunder (??), inclusief het verschil in Evaluatie en de gemiste Beste zet.
+• Instelbaar via de pop-up: in- of uitschakelen, fouten van je tegenstander tonen, Enginediepte (4–22) kiezen en drempelwaarden in centipionnen aanpassen.
+
+Privacy:
+• 100% lokale analyse in je browser. Er worden geen stellingen, zetten of gegevens verstuurd.

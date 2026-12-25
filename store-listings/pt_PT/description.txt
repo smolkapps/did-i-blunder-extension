@@ -1,0 +1,10 @@
+Cometi um erro grave? monitoriza a tua partida de xadrez em direto e alerta-te no momento em que um lance perde vantagem, através de um motor Stockfish local a correr no teu navegador.
+
+Funcionalidades:
+• Deteção automática da cor das tuas peças no Lichess, Chess.com e Chessable.
+• Avaliação local lance a lance, ajustada à perspetiva de quem acabou de jogar.
+• Notificações discretas no ecrã para Imprecisão (?!), Erro (?) e Erro grave (??), indicando a variação de Avaliação e o Melhor lance.
+• Opções configuráveis: ativa ou pausa o motor, mostra erros do adversário, define a Profundidade do motor (4–22) e personaliza os limiares em centipeões.
+
+Privacidade:
+• Processamento 100% local. Nenhuma posição ou lance é enviado para fora do teu navegador.

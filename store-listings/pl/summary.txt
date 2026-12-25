@@ -1,0 +1,1 @@
+Śledzi Twoją partię szachów na żywo przez lokalny Stockfish i od razu zgłasza poważny błąd. Żadne dane nie opuszczają przeglądarki.

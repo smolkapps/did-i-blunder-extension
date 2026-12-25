@@ -1,0 +1,1 @@
+Memantau permainan catur langsung anda dengan Stockfish tempatan dan memaklumkan kesilapan besar serta-merta. Tiada data keluar.

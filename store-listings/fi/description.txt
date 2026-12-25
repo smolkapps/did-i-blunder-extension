@@ -1,0 +1,10 @@
+Teinkö vakavan virheen? seuraa käynnissä olevaa shakkipeliäsi ja ilmoittaa välittömästi, jos siirto heikentää asemaa selvästi, käyttäen selaimessa toimivaa paikallista Stockfish-moottoria.
+
+Ominaisuudet:
+• Automaattinen värin ja laudan tunnistus Lichessissä, Chess.comissa ja Chessablessa.
+• Paikallinen Stockfish-Arvio jokaisen siirron jälkeen siirtäjän näkökulmasta.
+• Selkeät ilmoitukset luokilla Epätarkkuus (?!), Virhe (?) ja Vakava virhe (??), mukana Arvio-muutos sekä Paras siirto.
+• Säädettävät asetukset: kytke seuranta päälle tai pois, näytä vastustajan virheet, valitse Hakusyvyys (4–22) ja muokkaa kynnysarvoja senttisotilaina.
+
+Tietosuoja:
+• 100 % paikallinen analyysi. Yhtään asemaa tai siirtoa ei lähetetä selaimen ulkopuolelle.

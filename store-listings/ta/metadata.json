@@ -1,0 +1,8 @@
+{
+  "locale": "ta",
+  "policy_revision": "2026-12-25-local-only-1765f5b1b9dd",
+  "title": "பெரும் பிழை செய்தேனா?",
+  "summary": "உள்ளூர் Stockfish மூலம் உங்கள் நேரடி சதுரங்க ஆட்டத்தைக் கண்காணித்து பெரும் பிழையை உடனே தெரிவிக்கும். தரவு வெளியேறாது.",
+  "category": "games",
+  "architecture": "100% local in-browser Stockfish UCI worker"
+}
